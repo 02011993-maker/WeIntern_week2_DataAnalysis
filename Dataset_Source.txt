@@ -1,0 +1,13 @@
+Dataset Name: Sample Superstore Dataset
+
+Source: Kaggle
+
+Dataset URL: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+
+Original File Format: Excel Workbook (.xlsx)
+
+Submission File Format: CSV (.csv)
+
+Description: Retail sales dataset containing order details, customer information, product categories, sales, profit, quantity, discounts and regional information.
+
+Total Records: 9,994
